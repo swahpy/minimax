@@ -100,7 +100,11 @@ local now_if_args, later = Config.now_if_args, Config.later
 -- end)
 now_if_args(function()
   add({ "https://github.com/romus204/tree-sitter-manager.nvim" })
+  -- Use the manager's bundled queries when old site query links are missing.
+  local manager = vim.pack.get({ "tree-sitter-manager.nvim" }, { info = false })[1]
+  vim.opt.runtimepath:append(manager.path .. "/runtime")
   require("tree-sitter-manager").setup({
+    highlight = true, -- Includes Neovim 0.13's bundled diff parser
     -- Optional: custom paths
     -- parser_dir = vim.fn.stdpath("data") .. "/site/parser",
     -- query_dir = vim.fn.stdpath("data") .. "/site/queries",
