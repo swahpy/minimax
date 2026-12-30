@@ -317,17 +317,17 @@ now_if_args(function()
 end)
 
 -- 'zbirenbaum/copilot.lua' is the pure lua replacement for github/copilot.vim.
-later(function()
-  add({ "https://github.com/zbirenbaum/copilot.lua" })
-  require("copilot").setup({
-    suggestion = {
-      auto_trigger = true,
-      keymap = {
-        accept = "<M-i>",
-      },
-    },
-  })
-end)
+-- later(function()
+--   add({ "https://github.com/zbirenbaum/copilot.lua" })
+--   require("copilot").setup({
+--     suggestion = {
+--       auto_trigger = true,
+--       keymap = {
+--         accept = "<M-i>",
+--       },
+--     },
+--   })
+-- end)
 
 -- 'github/copilot.vim' is a Vim/Neovim plugin for GitHub Copilot.
 -- later(function()
@@ -362,12 +362,12 @@ end)
 --   })
 -- end)
 
-later(function()
-  add({ "https://github.com/coder/claudecode.nvim" })
-  require("claudecode").setup({
-    terminal_cmd = "claude --settings ~/.claude/settings.aicore.json",
-  })
-end)
+-- later(function()
+--   add({ "https://github.com/coder/claudecode.nvim" })
+--   require("claudecode").setup({
+--     terminal_cmd = "claude --settings ~/.claude/settings.aicore.json",
+--   })
+-- end)
 
 -- lspeek.nvim: A small Neovim plugin to preview LSP definitions and type definitions in a read-only
 -- floating window.
